@@ -157,14 +157,6 @@
   "daily_series": {
     "petrol95": [
       {
-        "date": "2026-10-30",
-        "bfp": 1685.418,
-        "unit_over_under": 58.092,
-        "reference": 1743.51,
-        "cycle": "2026-12-02",
-        "source": "cef_official"
-      },
-      {
         "date": "2026-11-02",
         "bfp": 1587.695,
         "unit_over_under": 155.815,
@@ -408,14 +400,6 @@
       }
     ],
     "petrol93": [
-      {
-        "date": "2026-10-30",
-        "bfp": 1681.924,
-        "unit_over_under": 24.586,
-        "reference": 1706.51,
-        "cycle": "2026-12-02",
-        "source": "cef_official"
-      },
       {
         "date": "2026-11-02",
         "bfp": 1584.198,
@@ -661,14 +645,6 @@
     ],
     "diesel005": [
       {
-        "date": "2026-10-30",
-        "bfp": 2360.28,
-        "unit_over_under": -146.65,
-        "reference": 2213.63,
-        "cycle": "2026-12-02",
-        "source": "cef_official"
-      },
-      {
         "date": "2026-11-02",
         "bfp": 2301.663,
         "unit_over_under": -88.033,
@@ -913,14 +889,6 @@
     ],
     "diesel0005": [
       {
-        "date": "2026-10-30",
-        "bfp": 2415.666,
-        "unit_over_under": -117.636,
-        "reference": 2298.03,
-        "cycle": "2026-12-02",
-        "source": "cef_official"
-      },
-      {
         "date": "2026-11-02",
         "bfp": 2347.489,
         "unit_over_under": -49.459,
@@ -1164,14 +1132,6 @@
       }
     ],
     "illpar": [
-      {
-        "date": "2026-10-30",
-        "bfp": 2354.746,
-        "unit_over_under": -181.618,
-        "reference": 2173.128,
-        "cycle": "2026-12-02",
-        "source": "cef_official"
-      },
       {
         "date": "2026-11-02",
         "bfp": 2285.251,
@@ -1425,11 +1385,6 @@
   },
   "exchange_rate_series": [
     {
-      "date": "2026-10-30",
-      "rate": 16.634,
-      "source": "cef_official"
-    },
-    {
       "date": "2026-11-02",
       "rate": 16.6358,
       "source": "cef_official"
@@ -1525,7 +1480,7 @@
       "source": "cef_official"
     }
   ],
-  "current_exchange_rate": 17.3325,
+  "current_exchange_rate": 17.3775,
   "accuracy": {
     "n": 90,
     "mean_abs_pct_error": 1.36,
@@ -2698,12 +2653,6 @@
   },
   "news": [
     {
-      "title": "US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-27-us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say/",
-      "source": "Daily Maverick",
-      "published": "2026-11-27T11:19:58+00:00"
-    },
-    {
       "title": "Festive cheer as petrol set for big cut of nearly R4 per litre",
       "link": "https://www.citizen.co.za/business/festive-cheer-as-petrol-set-for-big-cut-of-nearly-r4-per-litre/",
       "source": "The Citizen",
@@ -2741,7 +2690,7 @@
     }
   ],
   "review_period_closed": true,
-  "days_until_next_price_change": 3,
+  "days_until_next_price_change": 2,
   "context": {
     "brent_futures": {
       "series": [
@@ -5828,5 +5777,5 @@
       ]
     }
   },
-  "generated_at": "2026-11-29T23:18:47.382362"
+  "generated_at": "2026-11-30T00:18:49.137202"
 }
