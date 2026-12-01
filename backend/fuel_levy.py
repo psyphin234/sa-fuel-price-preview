@@ -31,7 +31,15 @@ Every slate levy change since the levy came back in May 2026 is listed, from the
 DMPR's monthly statements (gov.za; Engineering News for 2 Sep 2026, whose statement
 wasn't found). The October 2026 statement says 87.66c applied "from the 2nd of
 September", but 83.28c did and 87.66c from 7 Oct (the November statement starts
-from 87.66c): a copy error in the statement.
+from 87.66c): a copy error in the statement. The December 2026 statement calls the
+end-October balance of R17.441bn "positive", but the levy rose on it, which only
+fits money owed to the industry (about 150.8c by slate_estimate.py's formula,
+against 148.98c announced), so it's entered as negative.
+
+The December 2026 statement also gives the fuel levy as 379c petrol (relief "reduced
+by R1.00"), but its own petrol items only add up to the -352c change with a 50c
+rise: -436.50 products + 29.20 rand + 13.14 slate - 8.10 margins + 50 levy =
+-352.26. So RELIEF stays at R1.00 petrol until 5 Jan 2027.
 
 SLATE_BALANCES are the slate's month-end balances each statement quotes, the
 figure that sets the levy two months later (slate_estimate.py uses them to
@@ -70,6 +78,7 @@ SLATE = [
     {"effective": dt.date(2026, 9, 2), "from": 61.38, "to": 83.28, "announced": dt.date(2026, 8, 31), "source": "DMPR"},
     {"effective": dt.date(2026, 10, 7), "from": 83.28, "to": 87.66, "announced": dt.date(2026, 10, 5), "source": "DMPR"},
     {"effective": dt.date(2026, 11, 4), "from": 87.66, "to": 135.84, "announced": dt.date(2026, 11, 3), "source": "DMPR"},
+    {"effective": dt.date(2026, 12, 2), "from": 135.84, "to": 148.98, "announced": dt.date(2026, 12, 1), "source": "DMPR"},
 ]
 
 # The cumulative petrol and diesel slate at month end, in R billion (negative: owed
@@ -88,6 +97,8 @@ SLATE_BALANCES = [
     {"at": dt.date(2026, 7, 31), "balance": -9.519, "sets": dt.date(2026, 9, 2)},
     {"at": dt.date(2026, 8, 31), "balance": -10.45, "sets": dt.date(2026, 10, 7)},
     {"at": dt.date(2026, 9, 30), "balance": -15.876, "sets": dt.date(2026, 11, 4)},
+    # The statement calls this one "positive"; entered as negative (see above).
+    {"at": dt.date(2026, 10, 31), "balance": -17.441, "sets": dt.date(2026, 12, 2)},
 ]
 
 
