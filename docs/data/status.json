@@ -63,37 +63,37 @@
       "label": "Petrol 95 ULP",
       "official_avg_over_under": 153.301,
       "official_days_count": 13,
-      "blended_avg_over_under": 146.733,
+      "blended_avg_over_under": 146.899,
       "blended_days_count": 14,
       "projected_days_count": 10,
-      "projected_avg_over_under": 111.159,
+      "projected_avg_over_under": 112.219,
       "estimated_days": [
         {
           "date": "2026-12-16",
           "source": "estimated",
           "bfp": {
-            "petrol95": 1375.935,
-            "petrol93": 1354.595,
-            "diesel005": 1807.379,
-            "diesel0005": 1810.696,
-            "illpar": 1733.481
+            "petrol95": 1373.623,
+            "petrol93": 1352.364,
+            "diesel005": 1803.439,
+            "diesel0005": 1806.777,
+            "illpar": 1729.874
           },
           "unit_over_under": {
-            "petrol95": 61.355,
-            "petrol93": 45.695,
-            "diesel005": 335.251,
-            "diesel0005": 360.334,
-            "illpar": 386.647
+            "petrol95": 63.667,
+            "petrol93": 47.926,
+            "diesel005": 339.191,
+            "diesel0005": 364.253,
+            "illpar": 390.254
           },
-          "exchange_rate": 17.7108,
+          "exchange_rate": 17.6833,
           "note": "Estimated from US petrol, diesel and Brent futures plus USD/ZAR, weighted by how CEF's own figures have tracked them - not the real Platts Mediterranean assessment.",
           "fallback": false
         }
       ],
       "manual_days": [],
-      "predicted_pump_price_change_c_per_l": -111.16,
+      "predicted_pump_price_change_c_per_l": -112.22,
       "current_price_c_per_l": 2672.0,
-      "predicted_new_price_c_per_l": 2560.84,
+      "predicted_new_price_c_per_l": 2559.78,
       "direction": "decrease",
       "note": "Based on CEF's official review-period average so far, plus this tool's estimate for 1 day(s) not yet published by CEF, and 10 more day(s) to the end of the review period assuming the BFP stays where it is now. The review period closes about six days before the price change, and the final government-announced price also reflects separate slate-levy/fuel-levy decisions, so treat this as a directional estimate, not a guarantee.",
       "follows": null,
@@ -104,37 +104,37 @@
       "label": "Petrol 93 ULP & LRP",
       "official_avg_over_under": 143.907,
       "official_days_count": 13,
-      "blended_avg_over_under": 136.892,
+      "blended_avg_over_under": 137.051,
       "blended_days_count": 14,
       "projected_days_count": 10,
-      "projected_avg_over_under": 98.893,
+      "projected_avg_over_under": 99.916,
       "estimated_days": [
         {
           "date": "2026-12-16",
           "source": "estimated",
           "bfp": {
-            "petrol95": 1375.935,
-            "petrol93": 1354.595,
-            "diesel005": 1807.379,
-            "diesel0005": 1810.696,
-            "illpar": 1733.481
+            "petrol95": 1373.623,
+            "petrol93": 1352.364,
+            "diesel005": 1803.439,
+            "diesel0005": 1806.777,
+            "illpar": 1729.874
           },
           "unit_over_under": {
-            "petrol95": 61.355,
-            "petrol93": 45.695,
-            "diesel005": 335.251,
-            "diesel0005": 360.334,
-            "illpar": 386.647
+            "petrol95": 63.667,
+            "petrol93": 47.926,
+            "diesel005": 339.191,
+            "diesel0005": 364.253,
+            "illpar": 390.254
           },
-          "exchange_rate": 17.7108,
+          "exchange_rate": 17.6833,
           "note": "Estimated from US petrol, diesel and Brent futures plus USD/ZAR, weighted by how CEF's own figures have tracked them - not the real Platts Mediterranean assessment.",
           "fallback": false
         }
       ],
       "manual_days": [],
-      "predicted_pump_price_change_c_per_l": -111.16,
+      "predicted_pump_price_change_c_per_l": -112.22,
       "current_price_c_per_l": 2635.0,
-      "predicted_new_price_c_per_l": 2523.84,
+      "predicted_new_price_c_per_l": 2522.78,
       "direction": "decrease",
       "note": "Based on CEF's official review-period average so far, plus this tool's estimate for 1 day(s) not yet published by CEF, and 10 more day(s) to the end of the review period assuming the BFP stays where it is now. The review period closes about six days before the price change, and the final government-announced price also reflects separate slate-levy/fuel-levy decisions, so treat this as a directional estimate, not a guarantee. The official Petrol 93 ULP & LRP change usually matches Petrol 95 ULP's, so this forecast uses Petrol 95 ULP's rather than Petrol 93 ULP & LRP's own over/under-recovery.",
       "follows": "petrol95",
@@ -145,37 +145,37 @@
       "label": "Diesel 0.05% S",
       "official_avg_over_under": 275.701,
       "official_days_count": 13,
-      "blended_avg_over_under": 279.955,
+      "blended_avg_over_under": 280.236,
       "blended_days_count": 14,
       "projected_days_count": 10,
-      "projected_avg_over_under": 302.995,
+      "projected_avg_over_under": 304.801,
       "estimated_days": [
         {
           "date": "2026-12-16",
           "source": "estimated",
           "bfp": {
-            "petrol95": 1375.935,
-            "petrol93": 1354.595,
-            "diesel005": 1807.379,
-            "diesel0005": 1810.696,
-            "illpar": 1733.481
+            "petrol95": 1373.623,
+            "petrol93": 1352.364,
+            "diesel005": 1803.439,
+            "diesel0005": 1806.777,
+            "illpar": 1729.874
           },
           "unit_over_under": {
-            "petrol95": 61.355,
-            "petrol93": 45.695,
-            "diesel005": 335.251,
-            "diesel0005": 360.334,
-            "illpar": 386.647
+            "petrol95": 63.667,
+            "petrol93": 47.926,
+            "diesel005": 339.191,
+            "diesel0005": 364.253,
+            "illpar": 390.254
           },
-          "exchange_rate": 17.7108,
+          "exchange_rate": 17.6833,
           "note": "Estimated from US petrol, diesel and Brent futures plus USD/ZAR, weighted by how CEF's own figures have tracked them - not the real Platts Mediterranean assessment.",
           "fallback": false
         }
       ],
       "manual_days": [],
-      "predicted_pump_price_change_c_per_l": -302.99,
+      "predicted_pump_price_change_c_per_l": -304.8,
       "current_price_c_per_l": 3037.48,
-      "predicted_new_price_c_per_l": 2734.49,
+      "predicted_new_price_c_per_l": 2732.68,
       "direction": "decrease",
       "note": "Based on CEF's official review-period average so far, plus this tool's estimate for 1 day(s) not yet published by CEF, and 10 more day(s) to the end of the review period assuming the BFP stays where it is now. The review period closes about six days before the price change, and the final government-announced price also reflects separate slate-levy/fuel-levy decisions, so treat this as a directional estimate, not a guarantee.",
       "follows": null,
@@ -186,37 +186,37 @@
       "label": "Diesel 0.005% S",
       "official_avg_over_under": 306.792,
       "official_days_count": 13,
-      "blended_avg_over_under": 310.616,
+      "blended_avg_over_under": 310.896,
       "blended_days_count": 14,
       "projected_days_count": 10,
-      "projected_avg_over_under": 331.332,
+      "projected_avg_over_under": 333.128,
       "estimated_days": [
         {
           "date": "2026-12-16",
           "source": "estimated",
           "bfp": {
-            "petrol95": 1375.935,
-            "petrol93": 1354.595,
-            "diesel005": 1807.379,
-            "diesel0005": 1810.696,
-            "illpar": 1733.481
+            "petrol95": 1373.623,
+            "petrol93": 1352.364,
+            "diesel005": 1803.439,
+            "diesel0005": 1806.777,
+            "illpar": 1729.874
           },
           "unit_over_under": {
-            "petrol95": 61.355,
-            "petrol93": 45.695,
-            "diesel005": 335.251,
-            "diesel0005": 360.334,
-            "illpar": 386.647
+            "petrol95": 63.667,
+            "petrol93": 47.926,
+            "diesel005": 339.191,
+            "diesel0005": 364.253,
+            "illpar": 390.254
           },
-          "exchange_rate": 17.7108,
+          "exchange_rate": 17.6833,
           "note": "Estimated from US petrol, diesel and Brent futures plus USD/ZAR, weighted by how CEF's own figures have tracked them - not the real Platts Mediterranean assessment.",
           "fallback": false
         }
       ],
       "manual_days": [],
-      "predicted_pump_price_change_c_per_l": -331.33,
+      "predicted_pump_price_change_c_per_l": -333.13,
       "current_price_c_per_l": 3065.88,
-      "predicted_new_price_c_per_l": 2734.55,
+      "predicted_new_price_c_per_l": 2732.75,
       "direction": "decrease",
       "note": "Based on CEF's official review-period average so far, plus this tool's estimate for 1 day(s) not yet published by CEF, and 10 more day(s) to the end of the review period assuming the BFP stays where it is now. The review period closes about six days before the price change, and the final government-announced price also reflects separate slate-levy/fuel-levy decisions, so treat this as a directional estimate, not a guarantee.",
       "follows": null,
@@ -227,37 +227,37 @@
       "label": "Illuminating Paraffin",
       "official_avg_over_under": 357.476,
       "official_days_count": 13,
-      "blended_avg_over_under": 359.56,
+      "blended_avg_over_under": 359.817,
       "blended_days_count": 14,
       "projected_days_count": 10,
-      "projected_avg_over_under": 370.846,
+      "projected_avg_over_under": 372.499,
       "estimated_days": [
         {
           "date": "2026-12-16",
           "source": "estimated",
           "bfp": {
-            "petrol95": 1375.935,
-            "petrol93": 1354.595,
-            "diesel005": 1807.379,
-            "diesel0005": 1810.696,
-            "illpar": 1733.481
+            "petrol95": 1373.623,
+            "petrol93": 1352.364,
+            "diesel005": 1803.439,
+            "diesel0005": 1806.777,
+            "illpar": 1729.874
           },
           "unit_over_under": {
-            "petrol95": 61.355,
-            "petrol93": 45.695,
-            "diesel005": 335.251,
-            "diesel0005": 360.334,
-            "illpar": 386.647
+            "petrol95": 63.667,
+            "petrol93": 47.926,
+            "diesel005": 339.191,
+            "diesel0005": 364.253,
+            "illpar": 390.254
           },
-          "exchange_rate": 17.7108,
+          "exchange_rate": 17.6833,
           "note": "Estimated from US petrol, diesel and Brent futures plus USD/ZAR, weighted by how CEF's own figures have tracked them - not the real Platts Mediterranean assessment.",
           "fallback": false
         }
       ],
       "manual_days": [],
-      "predicted_pump_price_change_c_per_l": -494.48,
+      "predicted_pump_price_change_c_per_l": -496.68,
       "current_price_c_per_l": 3113.0,
-      "predicted_new_price_c_per_l": 2618.52,
+      "predicted_new_price_c_per_l": 2616.32,
       "direction": "decrease",
       "note": "Based on CEF's official review-period average so far, plus this tool's estimate for 1 day(s) not yet published by CEF, and 10 more day(s) to the end of the review period assuming the BFP stays where it is now. The review period closes about six days before the price change, and the final government-announced price also reflects separate slate-levy/fuel-levy decisions, so treat this as a directional estimate, not a guarantee. Its price is a retail price that has moved by about 1.33 times the over/under-recovery (it carries VAT and other margins), and the forecast allows for that.",
       "follows": null,
@@ -544,8 +544,8 @@
       },
       {
         "date": "2026-12-16",
-        "bfp": 1375.935,
-        "unit_over_under": 61.355,
+        "bfp": 1373.623,
+        "unit_over_under": 63.667,
         "reference": 1437.29,
         "cycle": "2027-01-06",
         "source": "estimated"
@@ -830,8 +830,8 @@
       },
       {
         "date": "2026-12-16",
-        "bfp": 1354.595,
-        "unit_over_under": 45.695,
+        "bfp": 1352.364,
+        "unit_over_under": 47.926,
         "reference": 1400.29,
         "cycle": "2027-01-06",
         "source": "estimated"
@@ -1116,8 +1116,8 @@
       },
       {
         "date": "2026-12-16",
-        "bfp": 1807.379,
-        "unit_over_under": 335.251,
+        "bfp": 1803.439,
+        "unit_over_under": 339.191,
         "reference": 2142.63,
         "cycle": "2027-01-06",
         "source": "estimated"
@@ -1402,8 +1402,8 @@
       },
       {
         "date": "2026-12-16",
-        "bfp": 1810.696,
-        "unit_over_under": 360.334,
+        "bfp": 1806.777,
+        "unit_over_under": 364.253,
         "reference": 2171.03,
         "cycle": "2027-01-06",
         "source": "estimated"
@@ -1688,8 +1688,8 @@
       },
       {
         "date": "2026-12-16",
-        "bfp": 1733.481,
-        "unit_over_under": 386.647,
+        "bfp": 1729.874,
+        "unit_over_under": 390.254,
         "reference": 2120.13,
         "cycle": "2027-01-06",
         "source": "estimated"
@@ -1816,11 +1816,11 @@
     },
     {
       "date": "2026-12-16",
-      "rate": 17.7108,
+      "rate": 17.6833,
       "source": "estimated"
     }
   ],
-  "current_exchange_rate": 17.6886,
+  "current_exchange_rate": 17.6583,
   "accuracy": {
     "n": 90,
     "mean_abs_pct_error": 1.18,
@@ -3522,7 +3522,7 @@
         ],
         [
           "2026-12-16",
-          82.26
+          82.28
         ]
       ],
       "data_to": "2026-12-16"
@@ -6232,5 +6232,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T11:18:41.979734"
+  "generated_at": "2026-12-16T12:18:41.610876"
 }
