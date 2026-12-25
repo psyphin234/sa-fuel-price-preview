@@ -267,19 +267,6 @@
   "daily_series": {
     "petrol95": [
       {
-        "date": "2026-11-25",
-        "bfp": 1304.17,
-        "unit_over_under": 540.16,
-        "reference": 1844.33,
-        "cycle": "2026-12-02",
-        "source": "cef_official",
-        "estimate": {
-          "bfp": 1323.146,
-          "error_c_per_l": -18.976,
-          "pct_error": -1.46
-        }
-      },
-      {
         "date": "2026-11-26",
         "bfp": 1313.492,
         "unit_over_under": 530.838,
@@ -552,19 +539,6 @@
       }
     ],
     "petrol93": [
-      {
-        "date": "2026-11-25",
-        "bfp": 1290.681,
-        "unit_over_under": 516.649,
-        "reference": 1807.33,
-        "cycle": "2026-12-02",
-        "source": "cef_official",
-        "estimate": {
-          "bfp": 1297.9,
-          "error_c_per_l": -7.219,
-          "pct_error": -0.56
-        }
-      },
       {
         "date": "2026-11-26",
         "bfp": 1290.0,
@@ -839,19 +813,6 @@
     ],
     "diesel005": [
       {
-        "date": "2026-11-25",
-        "bfp": 1949.905,
-        "unit_over_under": 405.725,
-        "reference": 2355.63,
-        "cycle": "2026-12-02",
-        "source": "cef_official",
-        "estimate": {
-          "bfp": 1958.19,
-          "error_c_per_l": -8.285,
-          "pct_error": -0.42
-        }
-      },
-      {
         "date": "2026-11-26",
         "bfp": 1976.705,
         "unit_over_under": 378.925,
@@ -1125,19 +1086,6 @@
     ],
     "diesel0005": [
       {
-        "date": "2026-11-25",
-        "bfp": 1964.941,
-        "unit_over_under": 465.089,
-        "reference": 2430.03,
-        "cycle": "2026-12-02",
-        "source": "cef_official",
-        "estimate": {
-          "bfp": 1972.258,
-          "error_c_per_l": -7.317,
-          "pct_error": -0.37
-        }
-      },
-      {
         "date": "2026-11-26",
         "bfp": 1993.45,
         "unit_over_under": 436.58,
@@ -1410,19 +1358,6 @@
       }
     ],
     "illpar": [
-      {
-        "date": "2026-11-25",
-        "bfp": 1879.783,
-        "unit_over_under": 568.345,
-        "reference": 2448.128,
-        "cycle": "2026-12-02",
-        "source": "cef_official",
-        "estimate": {
-          "bfp": 1898.33,
-          "error_c_per_l": -18.547,
-          "pct_error": -0.99
-        }
-      },
       {
         "date": "2026-11-26",
         "bfp": 1902.458,
@@ -1704,11 +1639,6 @@
     "illpar": []
   },
   "exchange_rate_series": [
-    {
-      "date": "2026-11-25",
-      "rate": 17.5868,
-      "source": "cef_official"
-    },
     {
       "date": "2026-11-26",
       "rate": 17.5185,
@@ -3028,7 +2958,7 @@
     }
   ],
   "review_period_closed": false,
-  "days_until_next_price_change": 12,
+  "days_until_next_price_change": 11,
   "context": {
     "brent_futures": {
       "series": [
@@ -6255,5 +6185,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-25T23:18:44.386972"
+  "generated_at": "2026-12-26T00:18:44.427674"
 }
