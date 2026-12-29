@@ -30,7 +30,7 @@
      the local files below are cache-busters: raise one whenever its file changes,
      so browsers fetch the new copy instead of a cached one. -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=Sora:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 <!-- Chart.js draws every chart. The integrity hash pins this exact file: if the
      version changes, the hash must change with it, or the browser refuses the
      script and the charts disappear. -->
@@ -323,6 +323,33 @@
       </footer>
 
     </section>
+    <!-- Share this forecast: a text and a picture to paste elsewhere, filled in by
+         share.js. Outside #content so it stays last on the page; hidden until there's data. -->
+    <section class="panel share-panel" id="share-panel" aria-labelledby="share-title" hidden>
+      <div class="panel-head">
+        <h2 id="share-title">Share this forecast</h2>
+        <p class="muted small">The petrol and diesel figures, ready to paste into WhatsApp groups or other websites. They update with the forecast above.</p>
+      </div>
+      <div class="share-grid">
+        <div>
+          <img id="share-image" class="share-image" width="1080" height="1350" alt="" hidden>
+          <div class="share-actions">
+            <button type="button" class="btn btn-primary" id="share-send" hidden>Share picture</button>
+            <button type="button" class="btn" id="share-copy-image" hidden>Copy picture</button>
+            <a class="btn" id="share-download" href="#" hidden>Download picture</a>
+          </div>
+        </div>
+        <div>
+          <div class="share-text" id="share-text"></div>
+          <div class="share-actions">
+            <button type="button" class="btn btn-primary" id="share-copy-chat">Copy for WhatsApp</button>
+            <button type="button" class="btn" id="share-copy-plain">Copy for a website</button>
+            <a class="btn" id="share-whatsapp" href="https://wa.me/" target="_blank" rel="noopener">Open in WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <p class="share-status small" id="share-status" role="status"></p>
+    </section>
   </main>
 </div>
 
@@ -330,11 +357,12 @@
 
 <!-- Scripts, in this order: circuit.js (the circuit board behind the page, the
      same file on every PsyPhin site), fx.js (needs Chart.js already loaded so its
-     glow applies to every chart), context.js (defines window.renderContext), and
-     app.js last, which uses them all. -->
+     glow applies to every chart), context.js (defines window.renderContext), share.js
+     (defines window.renderShare), and app.js last, which uses them all. -->
 <script src="circuit.js?v=2"></script>
 <script src="fx.js?v=3"></script>
 <script src="context.js?v=3"></script>
-<script src="app.js?v=22"></script>
+<script src="share.js?v=1"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>

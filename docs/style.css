@@ -1019,6 +1019,24 @@ td.num, th.num { text-align: right; }
 .faq-panel details[open] p { animation: faq-open .35s ease; }
 @keyframes faq-open { from { opacity: 0; transform: translateY(-4px); } }
 
+/* ---- share panel (share.js): the picture beside the text, with their buttons ---- */
+.share-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px; align-items: start; }
+.share-image { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 14px; }
+.share-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(4,8,23,0.55);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.share-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.share-actions a.btn { text-decoration: none; }
+.share-actions [hidden], .share-image[hidden] { display: none; }
+.share-status { margin: 12px 0 0; min-height: 1.5em; color: var(--status-good); }
+
 .site-footer {
   position: relative;
   padding: 22px 20px calc(26px + env(safe-area-inset-bottom, 0px));
@@ -1072,6 +1090,8 @@ td.num, th.num { text-align: right; }
   .chart-wrap--short { height: 200px; }
   .fuel-tabs { border-radius: 16px; }
   .fuel-tab { padding: 8px 12px; }
+  .share-grid { grid-template-columns: 1fr; }
+  .share-actions .btn { flex: 1 1 auto; text-align: center; }
   .field { min-width: 0; flex: 1 1 140px; }
 }
 

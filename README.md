@@ -111,6 +111,8 @@ docs/
   context.js                     - the "Oil and the Strait of Hormuz" section
                                    (identical copy in frontend/)
                                    (fetches docs/data/status.json, no backend calls)
+  share.js                       - the "Share this forecast" text and picture at the
+                                   bottom of the page (identical copy in frontend/)
   circuit.js                     - the glowing circuit-board background (identical
                                    copy in frontend/ and on psyphin.co.za)
   fx.js                          - decoration only: the import-routes map in the

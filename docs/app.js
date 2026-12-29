@@ -1352,6 +1352,71 @@
     });
   }
 
+  // The figures for the "Share this forecast" panel (share.js words and draws them).
+  // Everything comes from the same helpers as the headline cards, so the two agree.
+  // Petrol and diesel only. null when a price is missing, which hides the panel.
+  const SHARE_FUELS = ["petrol95", "petrol93", "diesel005", "diesel0005"];
+  function shareModel() {
+    const d = state.data;
+    const ann = d.announced_change;
+    const effective = ann ? ann.effective : d.predicted_change_date;
+    const perFuel = (fn) => Object.fromEntries(SHARE_FUELS.map((f) => [f, fn(f)]));
+    const fuels = perFuel((f) => {
+      if (ann) return { now: ann.previous_price[f], next: ann.new_price[f], change: ann.change[f], range: null };
+      const pred = d.predictions[f];
+      const levy = levyFor(f);
+      const change = pred.predicted_pump_price_change_c_per_l + levy;
+      return { now: pred.current_price_c_per_l, next: pred.predicted_new_price_c_per_l + levy, change, range: likelyRange(f, change) };
+    });
+    if (!effective || SHARE_FUELS.some((f) => [fuels[f].now, fuels[f].next, fuels[f].change].some((v) => v === null || v === undefined))) return null;
+
+    // Fuel levy: the note says whether temporary relief starts, shrinks or ends.
+    const dayBefore = new Date(effective + "T00:00:00Z");
+    dayBefore.setUTCDate(dayBefore.getUTCDate() - 1);
+    const before = reliefOn(dayBefore.toISOString().slice(0, 10), "petrol95"), after = reliefOn(effective, "petrol95");
+    const levyPart = (values) => ({
+      label: "Fuel levy", estimate: false, values,
+      note: !SHARE_FUELS.some((f) => values[f]) ? "no change announced"
+        : before && !after ? "temporary relief ends" : before && after ? "temporary relief changes"
+        : after ? "temporary relief starts" : "announced change",
+    });
+    const parts = [];
+    if (ann) {
+      // The Basic Fuel Price part is CEF's final average (from the track record); what
+      // the levy doesn't explain is the slate levy and any other official decision.
+      const final = perFuel((f) => {
+        const row = (((d.track_record || {}).fuels || {})[f] || []).find((r) => r.effective === effective);
+        return row && row.final !== null && row.final !== undefined ? row.final : null;
+      });
+      if (SHARE_FUELS.every((f) => final[f] !== null)) {
+        const levy = perFuel((f) => (before ? before.relief[f] || 0 : 0) - (after ? after.relief[f] || 0 : 0));
+        parts.push({ label: "Fuel import cost", note: "oil price and the rand", estimate: false, values: final },
+          levyPart(levy),
+          { label: "Slate levy and other", note: "set by the DMPR", estimate: false, values: perFuel((f) => fuels[f].change - final[f] - levy[f]) });
+      }
+    } else {
+      const lc = onForecastDate(d.levy_change), sc = onForecastDate(d.slate_change), se = slateEstimate();
+      const settled = d.predictions.petrol95.official_days_count >= (d.review_days || []).length;
+      parts.push(
+        { label: "Fuel import cost", note: settled ? "oil price and the rand" : "oil and rand, part estimated", estimate: !settled,
+          values: perFuel((f) => d.predictions[f].predicted_pump_price_change_c_per_l) },
+        levyPart(perFuel((f) => lc ? lc.change[f] || 0 : 0)),
+        sc ? { label: "Slate levy", note: "announced", estimate: false, values: perFuel((f) => sc.change[f] || 0) }
+          : se ? { label: "Slate levy", note: "estimate, not announced yet", estimate: true, values: perFuel((f) => se.change[f] || 0) }
+          : { label: "Slate levy", note: "not included, not announced yet", estimate: true, values: perFuel(() => null) });
+    }
+
+    const days = d.review_days || [];
+    const official = d.predictions.petrol95.official_days_count;
+    const seen = days.filter((x) => x.status !== "to_come").length;
+    return {
+      effective, announced: !!ann, early: !ann && seen < days.length / 2, fuels, parts,
+      progress: ann || !days.length ? "" : official >= days.length ? `CEF has published all ${days.length} days that set it.`
+        : `CEF has published ${official} of the ${days.length} days that set it.`,
+      generatedAt: d.generated_at,
+    };
+  }
+
   // Redraws the whole page from state. Called after every load and on every tab change.
   function render() {
     buildTabs();
@@ -1367,6 +1432,7 @@
     renderTable();
     renderNews();
     if (window.renderContext) window.renderContext(state.data.context);
+    if (window.renderShare) window.renderShare(shareModel());
   }
 
   // When the data was last downloaded (ms), for refreshIfStale() below.
